@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "career-launchpad",
+  "category": "Career & Projects",
+  "name": "Career Launchpad",
+  "icon": "✦",
+  "tagline": "Your step-by-step career coach for breaking into data analytics.",
+  "purpose": "Turn an overwhelming job search into a practical, guided roadmap. Work through ten stages and fifty actions, from choosing a target role and assessing skills to building your portfolio, preparing applications, interviewing and securing the job. Every action explains why it matters, what to do and provides a practical example.",
+  "features": [
+    "Ten-stage career roadmap with 50 actionable tasks",
+    "Progress dashboard, checklists and next recommended action",
+    "Detailed guidance, practical examples and downloadable worksheets",
+    "Evidence and notes saved automatically in your browser",
+    "Application tracker with status filters, follow-ups and CSV export",
+    "Workspace backup and restore"
+  ],
+  "steps": [
+    [
+      "Choose your direction",
+      "Explore data roles, industries and realistic job targets."
+    ],
+    [
+      "Build your foundation",
+      "Develop foundational analytical capabilities and assess your skills against real job ads."
+    ],
+    [
+      "Build your portfolio",
+      "Create relevant case studies and demonstrate your skills through tangible evidence."
+    ],
+    [
+      "Develop your professional identity",
+      "Prepare a tailored resume, cover letter and professional profile."
+    ],
+    [
+      "Discover, research and apply",
+      "Track opportunities, research employers and match your evidence to role requirements."
+    ],
+    [
+      "Interview, follow up and improve",
+      "Prepare STAR examples, practise technical questions, review feedback and work toward your first offer."
+    ]
+  ],
+  "repository": "https://github.com/jellyman-education/career-launchpad",
+  "launchUrl": "https://jellyman-education.github.io/career-launchpad/",
+  "version": null,
+  "releaseNote": "Live site verified 30 December 2026",
+  "audience": "Aspiring data analysts, graduates, career changers and learners preparing for their first data role.",
+  "why": "A structured job search replaces vague goals with manageable actions, practical evidence and regular reflection. Track what you have done and what to improve instead of treating applications as isolated events.",
+  "requirements": "A web browser. Progress, notes and opportunities are stored locally in the browser, not in GitHub. Export a workspace backup before clearing browser data or switching devices.",
+  "examples": [
+    [
+      "First data analyst role",
+      "A graduate wants a junior analytics role but is unsure which skills employers expect.",
+      "Compare job ads, prioritise skill gaps and build a portfolio case study with evidence.",
+      "A targeted learning plan, portfolio and relevant application materials."
+    ],
+    [
+      "Organised job search",
+      "A career changer is applying to several employers and losing track of follow-ups.",
+      "Save each opportunity, record the application status and next action, and prepare interview evidence.",
+      "An organised application pipeline with a clear next action for each opportunity."
+    ]
+  ],
+  "tips": [
+    "Start with a specific target role and compare real job advertisements.",
+    "Add genuine examples and links to your evidence notes as you complete tasks.",
+    "Review your application tracker regularly and export a backup of your workspace."
+  ],
+  "screenshots": [
+    {
+      "title": "Mission control",
+      "description": "See your ten-stage roadmap, progress, recommended action and follow-up radar.",
+      "image": "screenshots/screenshot-01.jpg",
+      "assetId": "career-launchpad-1"
+    },
+    {
+      "title": "Application tracker",
+      "description": "Organise saved roles, applications, interviews and next actions in one mission log.",
+      "image": "screenshots/screenshot-02.jpg",
+      "assetId": "career-launchpad-2"
+    },
+    {
+      "title": "Log an opportunity",
+      "description": "Record the employer, status, dates, contact, job link and next action.",
+      "image": "screenshots/screenshot-03.jpg",
+      "assetId": "career-launchpad-3"
+    },
+    {
+      "title": "Find your direction",
+      "description": "Compare data roles, choose target job titles and identify preferred industries.",
+      "image": "screenshots/screenshot-04.jpg",
+      "assetId": "career-launchpad-4"
+    },
+    {
+      "title": "Assess your skills",
+      "description": "Map technical and transferable skills to actual job requirements.",
+      "image": "screenshots/screenshot-05.jpg",
+      "assetId": "career-launchpad-5"
+    },
+    {
+      "title": "Build your portfolio",
+      "description": "Plan relevant projects, source datasets, perform analysis and publish case studies.",
+      "image": "screenshots/screenshot-06.jpg",
+      "assetId": "career-launchpad-6"
+    },
+    {
+      "title": "Build your professional identity",
+      "description": "Develop a targeted resume, cover letter, LinkedIn profile and introduction.",
+      "image": "screenshots/screenshot-07.jpg",
+      "assetId": "career-launchpad-7"
+    },
+    {
+      "title": "Research and apply",
+      "description": "Analyse job ads, research employers and tailor application materials.",
+      "image": "screenshots/screenshot-08.jpg",
+      "assetId": "career-launchpad-8"
+    },
+    {
+      "title": "Prepare for interviews",
+      "description": "Practise STAR stories, technical scenarios and questions for employers.",
+      "image": "screenshots/screenshot-09.jpg",
+      "assetId": "career-launchpad-9"
+    },
+    {
+      "title": "Evidence and notes",
+      "description": "Record evidence, links and reflections for individual tasks with automatic saving.",
+      "image": "screenshots/screenshot-10.jpg",
+      "assetId": "career-launchpad-10"
+    }
+  ]
+}
